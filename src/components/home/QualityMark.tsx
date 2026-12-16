@@ -8,20 +8,20 @@ import { nxFonts } from '@/lib/fonts';
 import s from './QualityMark.module.css';
 
 /**
- * Bonei quality mark — composition from the start of the supplied recording:
+ * Eshkar quality mark — composition from the start of the supplied recording:
  * a dark, airy field with thin vertical rules, a small centred heading between
  * diamonds, a large wordmark and one value with a short line beneath it.
- * Values are Bonei facts (bonei.co.il: about / credentials), not Emerald copy.
+ * Values are the fictional company's (src/data/company.ts).
  * Value change is our adaptation: the recording shows a single value, so the
  * swap (short rise + blur-to-focus, masked) is documented as ours.
  */
 const VALUES = [
-  { en: 'THREE GENERATIONS', he: 'שלושה דורות', text: 'משפחה אחת מאז 1972 — דור המייסדים, הדור השני, והדור השלישי שמוביל את החברה היום.' },
+  { en: 'SINCE 1994', he: 'שלושים שנה', text: 'שלושה עשורים של בנייה בשרון ובמרכז — מבניין המגורים הראשון בהרצליה ועד 14 פרויקטים פעילים בהתחדשות עירונית.' },
   { en: 'DEVELOP & BUILD', he: 'יזמות וביצוע', text: 'החברה היא היזם והקבלן המבצע: מתכנון הפרויקט, דרך הבנייה ועד תקופת הבדק — הכול בתוך הבית.' },
-  { en: 'BY YOUR SIDE', he: 'ליווי דיירים', text: 'מחלקת שינויי דיירים מלווה את התאמת הדירה, וסיירת הבדק מגיעה לכל קריאה גם אחרי המסירה.' },
-  { en: 'CERTIFIED', he: 'איכות מוכחת', text: 'סיווג קבלני ג׳5 בלתי מוגבל, תו תקן ISO 9001 ושלושה כוכבי בטיחות מטעם בוני הארץ.' },
+  { en: 'BY YOUR SIDE', he: 'ליווי דיירים', text: 'מחלקת שינויי דיירים מלווה את התאמת הדירה, וצוות הבדק מגיע לכל קריאה גם אחרי המסירה.' },
+  { en: 'CERTIFIED', he: 'איכות מוכחת', text: 'סיווג קבלני ג׳5 בלתי מוגבל, תו תקן ISO 9001 ותקן 5281 לבנייה ירוקה.' },
 ];
-const WORD = 'BONEI BINYAN';
+const WORD = 'ESHKAR';
 const HOLD = 3600;
 
 export default function QualityMark() {
@@ -84,7 +84,7 @@ export default function QualityMark() {
       <div className={s.rules} aria-hidden="true">{Array.from({ length: 13 }, (_, k) => <span key={k} data-rule />)}</div>
       <div className={s.inner}>
         <Orn className={s.orn}><h2 id="qm-title" className={s.kicker}>תו האיכות של</h2></Orn>
-        <p className={s.word} lang="en" aria-label="Bonei Binyan">
+        <p className={s.word} lang="en" aria-label="Eshkar">
           <span className={s.sheen} data-sheen aria-hidden="true">
             {WORD.split('').map((c, k) => <span key={k} data-ch className={c === ' ' ? s.sp : undefined}>{c}</span>)}
           </span>

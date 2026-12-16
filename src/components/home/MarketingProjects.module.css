@@ -1,10 +1,10 @@
 /* hand-over: slides under the sticky hero exactly like the previous #intro did */
 .sec { position: relative; overflow: clip; z-index: 1; margin-top: -100svh; padding-top: calc(var(--header-h) + clamp(1.5rem, 4.4vw, 6rem)); padding-bottom: var(--nx-y); }
 :global(html.motion) .sec [data-intro-line] > span { transform: translateY(105%); }
-/* veil in the cloud tail's exact tone (#eaebef) — only exists with motion on */
+/* veil in the cloud tail's exact tone (#eeedeb) — only exists with motion on */
 .mist { display: none; }
 :global(html.motion) .mist { display: block; position: absolute; z-index: 3; inset: 0 0 auto 0; height: 135svh; pointer-events: none;
-  background: linear-gradient(180deg, #eaebef 0%, #eaebef 74%, rgba(234, 235, 239, 0) 100%); }
+  background: linear-gradient(180deg, #eeedeb 0%, #eeedeb 74%, rgba(238, 237, 235, 0) 100%); }
 
 /* proportions measured from the supplied OUR PROJECTS grid (2000px frame): gap 47 · row-1 405/801/500 · row-2 555/500/650 · image 412 · strip 66 */
 .grid { position: relative; --g: clamp(14px, 2.35vw, 52px); --tile-h: clamp(220px, 20.6vw, 470px); --strip-h: clamp(52px, 3.3vw, 74px); display: grid; row-gap: var(--g); }

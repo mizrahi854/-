@@ -20,13 +20,13 @@ import s from './MarketingProjects.module.css';
  * row 2 = three cells of different widths, all images one height per row.
  */
 const ROW1 = [
-  { id: 'gardenia', pos: '50% 62%', sizes: '(max-width: 767px) 100vw, 40vw' },
-  { id: 'beilinson-7', pos: '50% 34%', sizes: '(max-width: 767px) 100vw, 25vw' },
+  { id: 'nof-hadarim', pos: '50% 62%', sizes: '(max-width: 767px) 100vw, 40vw' },
+  { id: 'tamar-7', pos: '50% 34%', sizes: '(max-width: 767px) 100vw, 25vw' },
 ];
 const ROW2 = [
-  { id: 'mivtza-kadesh', pos: '50% 30%', sizes: '(max-width: 767px) 100vw, 28vw' },
-  { id: 'hamaalot-7', pos: '50% 38%', sizes: '(max-width: 767px) 100vw, 25vw' },
-  { id: 'beilinson-6', pos: '50% 32%', sizes: '(max-width: 767px) 100vw, 33vw' },
+  { id: 'hagefen', pos: '50% 30%', sizes: '(max-width: 767px) 100vw, 28vw' },
+  { id: 'hamigdalor-7', pos: '50% 38%', sizes: '(max-width: 767px) 100vw, 25vw' },
+  { id: 'tamar-6', pos: '50% 32%', sizes: '(max-width: 767px) 100vw, 33vw' },
 ];
 const pick = (xs: typeof ROW1) => xs.map((x) => ({ ...x, p: getProject(x.id) as Project })).filter((x) => x.p && x.p.status === 'marketing' && x.p.images.length);
 
@@ -77,7 +77,7 @@ export default function MarketingProjects() {
               <span className={`ln ${s.t1}`} data-intro-line><span>פרויקטים</span></span>
               <span className={`ln ${s.t2}`} data-intro-line><span>בשיווק</span></span>
             </h2>
-            <p className={s.lead} data-fade><bdi>{count}</bdi> פרויקטים בשיווק ברעננה ובכפר סבא — מגורים בתכנון אדריכלי ייחודי, מהיזם והקבלן המבצע עצמו.</p>
+            <p className={s.lead} data-fade><bdi>{count}</bdi> פרויקטים בשיווק בשרון — מגורים בתכנון אדריכלי ייחודי, מהיזם והקבלן המבצע עצמו.</p>
           </header>
           {r1.map((x, i) => (
             <div key={x.id} className={`${s.cell} ${i === 0 ? s.wide : s.mid}`}>

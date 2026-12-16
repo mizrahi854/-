@@ -9,7 +9,7 @@ import { nxFonts } from '@/lib/fonts';
 import s from './AboutSplit.module.css';
 
 /**
- * About Bonei Binyan — live rebuild of the approved mock (1672×941 frame).
+ * About Eshkar — live rebuild of the approved mock (1672×941 frame).
  * Break points of the asymmetric cut were sampled from the mock's pixels
  * (x,y in frame px). The photo lives to the right of the cut; a thin glow
  * runs along it. Entrance (Zentry moment): the cut starts as a straight
@@ -27,13 +27,13 @@ const FINAL = clipFrom(EDGE);
 const LINE = EDGE.map(([x, y]) => `${x + 4},${y}`).join(' ');
 
 const SLIDES = [
-  { src: '/images/about/c46-c48-hadera.jpg', alt: 'שני בנייני C46 ו־C48 בחדרה בשעת דמדומים, בין שדרת דקלים לכביש' },
-  { src: '/images/about/c46-c48-twin.jpg', alt: 'שני בנייני C46 ו־C48 בחדרה מהחניה, בשעת ערב עם חלונות מוארים' },
+  { src: '/images/about/about-dusk.jpg', alt: 'שני מגדלי מגורים תאומים, מבט מלמעלה בשעת ערב', city: 'חדרה', name: 'TWIN PARK' },
+  { src: '/images/p/hamigdalor-7/00.jpg', alt: 'בניין מגורים בשקיעה, חזית אבן ועץ עם מרפסות מוארות', city: 'הרצליה', name: 'המגדלור 7' },
 ];
-// small facts row (founded 1972 and three generations — bonei.co.il; the third slot is verbal: no verified third figure)
+// small facts row (founded 1994 — fictional company; the third slot is verbal: no verified third figure)
 const FACTS = [
-  { v: '1972', l: 'שנת הקמה' },
-  { v: '3 דורות', l: 'של עשייה משפחתית' },
+  { v: '1994', l: 'שנת הקמה' },
+  { v: '+120', l: 'פרויקטים שהושלמו' },
   { v: 'יזמות וביצוע', l: 'תחת קורת גג אחת' },
 ];
 
@@ -119,17 +119,17 @@ export default function AboutSplit({ id = 'about', compact = false }: { id?: str
         <polyline points={LINE} className={s.halo} />
         <polyline points={LINE} className={s.core} />
       </svg>
-      <p className={s.caption} data-in>חדרה<span aria-hidden="true">|</span><bdi>C46 &amp; C48</bdi></p>
+      <p className={s.caption} data-in>{SLIDES[slide].city}<span aria-hidden="true">|</span><bdi>{SLIDES[slide].name}</bdi></p>
       <div className={s.pager} data-in role="group" aria-label="תמונות מהפרויקט">
         {SLIDES.map((x, i) => <button key={x.src} type="button" className={s.pg} aria-label={`תמונה ${i + 1} מתוך ${SLIDES.length}`} aria-current={slide === i} onClick={() => show(i)} />)}
       </div>
 
       <div className={s.text}>
-        <h2 id={`${id}-title`} className={s.title}><span className="nx-ln"><span>אודות בוני בניין</span></span></h2>
-        <p className={s.sub}><span className="nx-ln"><span>חושבים אנשים</span></span></p>
+        <h2 id={`${id}-title`} className={s.title}><span className="nx-ln"><span>אודות אשכר</span></span></h2>
+        <p className={s.sub}><span className="nx-ln"><span>בתים שנשארים</span></span></p>
         <span className={s.rule} aria-hidden="true" data-in />
         <p className={s.body} data-in>
-          <span>בוני בניין היא חברת יזמות ובנייה</span> <span>משפחתית הפועלת מאז <bdi>1972</bdi>. שלושה</span> <span>דורות של עשייה, מתכנון הפרויקט ועד</span> <span>למסירת המפתח.</span>
+          <span>אשכר היא חברת יזמות ובנייה</span> <span>הפועלת מאז <bdi>1994</bdi>. שלושים</span> <span>שנה של עשייה, מתכנון הפרויקט ועד</span> <span>למסירת המפתח.</span>
         </p>
         <Link href="/about" className={s.cta} data-in><span className={s.ctaText}>הסיפור שלנו</span><Arrow className={s.arr} /></Link>
       </div>

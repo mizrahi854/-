@@ -81,7 +81,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <div className={s.relGrid}>
               {related.map((r) => <ProjectCard key={r.id} p={r} ratio="4 / 3" sizes="(max-width: 767px) 100vw, 30vw" />)}
             </div>
-            <p className={`caption ${s.source}`}>מקור המידע: <a href={p.source} target="_blank" rel="noopener">עמוד הפרויקט באתר בוני בניין</a></p>
           </div>
         </section>
       )}

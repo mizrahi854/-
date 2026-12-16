@@ -24,7 +24,7 @@ import s from './BuildScene.module.css';
 export type BuildStage = { n: string; title: string; text: string };
 export type BuildCta = { title: string; text: string; label: string; href: string };
 
-export default function BuildScene({ id, kicker, titleLines, stages, cta, image = '/images/p/hamaalot-6/00.jpg', glow = 'c', plainTitle, large }: {
+export default function BuildScene({ id, kicker, titleLines, stages, cta, image = '/images/p/haerez-6/00.jpg', glow = 'c', plainTitle, large }: {
   id: string; large?: boolean; kicker: string; titleLines?: string[]; plainTitle?: string; stages: BuildStage[]; cta: BuildCta; image?: string; glow?: 'a' | 'b' | 'c' | 'd';
 }) {
   const root = useRef<HTMLElement>(null);

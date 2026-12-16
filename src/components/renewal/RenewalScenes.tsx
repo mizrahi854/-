@@ -12,7 +12,7 @@ import { ensureGsap, isSmall, prefersReducedMotion } from '@/lib/motion';
 import { nxEase, revealOrn, revealText, revealTiles, whenIn } from '@/lib/nxMotion';
 import s from './Renewal.module.css';
 
-/* All copy below is restated from bonei.co.il (about / urban-renewal / FAQ statements). */
+/* All copy below belongs to the fictional company (portfolio concept). */
 
 /** Hook: run a scene builder inside a reverted gsap context. */
 function useScene(build: (el: HTMLElement, gsap: typeof import('gsap').gsap) => void) {
@@ -29,8 +29,8 @@ function useScene(build: (el: HTMLElement, gsap: typeof import('gsap').gsap) => 
 /* 1 — hero: the shared page hero */
 export function RenewalHero() {
   return (
-    <NxHero id="ur-title" kicker="URBAN RENEWAL" lines={['התחדשות עירונית']} image="/images/p/gardenia/00.jpg" alt="הדמיית פרויקט גרדניה ברעננה — הריסה ובנייה מחדש של בניין ותיק"
-      lead={<>בוני בניין מובילה פרויקטים של <strong>תמ״א 38 והריסה ובנייה מחדש בשרון</strong> — כיזם וכקבלן המבצע, תחת קורת גג אחת, בשקיפות ובעדכון שוטף של בעלי הדירות.</>}
+    <NxHero id="ur-title" kicker="URBAN RENEWAL" lines={['התחדשות עירונית']} image="/images/p/nof-hadarim/00.jpg" alt="הדמיית פרויקט נוף הדרים בהוד השרון — הריסה ובנייה מחדש של בניין ותיק"
+      lead={<>אשכר מובילה פרויקטים של <strong>תמ״א 38 והריסה ובנייה מחדש בשרון</strong> — כיזם וכקבלן המבצע, תחת קורת גג אחת, בשקיפות ובעדכון שוטף של בעלי הדירות.</>}
       cta={{ href: '#renewal-contact', label: 'השאירו פרטים לבדיקת הבניין' }} />
   );
 }
@@ -46,13 +46,13 @@ export function RenewalStory() {
     <section ref={ref} className={s.story} aria-labelledby="ur-story">
       <div className={`nx-wrap ${s.storyGrid}`}>
         <div className={s.storyHead}>
-          <p className={s.latinBig} lang="en" data-fade>BONEI RENEWAL</p>
+          <p className={s.latinBig} lang="en" data-fade>ESHKAR RENEWAL</p>
           <Orn className={s.storyOrn}><h2 id="ur-story" className={s.storyTitle}>מחדשים את השרון</h2></Orn>
           {active && <p className={s.storyFig} data-fade><span className={s.storyNum}><bdi>{active.value}</bdi></span> {active.label}</p>}
         </div>
         <span className={s.vrule} aria-hidden="true" />
         <div className={s.storyBody}>
-          <p data-fade>בוני בניין מתמחה בהתחדשות עירונית <strong>באזורי הביקוש בשרון — רעננה, כפר סבא, רמת השרון והרצליה</strong>, בפרויקטים של חיזוק ותוספת, ושל הריסה ובנייה מחדש.</p>
+          <p data-fade>אשכר מתמחה בהתחדשות עירונית <strong>באזורי הביקוש בשרון — רעננה, כפר סבא, רמת השרון, הוד השרון והרצליה</strong>, בפרויקטים של חיזוק ותוספת, ושל הריסה ובנייה מחדש.</p>
           <p data-fade>החברה היא <strong>גם היזם וגם הקבלן המבצע</strong>: כל השלבים — מחתימת החוזים ותכנון הפרויקט, דרך הבנייה ועד תקופת הבדק — מתבצעים בתוך החברה.</p>
           <p data-fade>לכל פרויקט ניתן <strong>אופי ייחודי ועיצוב אדריכלי משלו</strong>, תוך שמירה על אופי השכונה שסביבו. הצוות פועל בשיתוף פעולה מלא עם הרשויות, ובעדכון שוטף של בעלי הדירות לאורך הדרך.</p>
         </div>
@@ -62,7 +62,7 @@ export function RenewalStory() {
 }
 
 /* 3 — renewal projects (verified photographs/renders only, with their real status) */
-const RENEWAL_PICK = ['maccabi-51', 'mivtza-kadesh', 'hamaalot-6', 'borochov-37', 'maccabi-22', 'bar-ilan-42'];
+const RENEWAL_PICK = ['hazayit-51', 'hagefen', 'haerez-6', 'hashaked-37', 'haerez-22', 'hanarkis-42'];
 export function RenewalProjects() {
   const list = RENEWAL_PICK.map((id) => projects.find((p) => p.id === id)).filter((p): p is Project => !!p && !!p.images.length && !!p.renewal);
   const ref = useScene((el) => { revealOrn(el, 'top 85%'); revealTiles(el); });
@@ -127,7 +127,7 @@ export function RenewalSupport() {
 
 /* 6 — FAQ */
 const FAQ = [
-  { q: 'מי מבצע את הבנייה בפועל?', a: 'בוני בניין עצמה. החברה היא גם היזם וגם הקבלן המבצע, וכל השלבים — מחתימת החוזים ותכנון הפרויקט, דרך הבנייה ועד תקופת הבדק — מתבצעים בתוך החברה.' },
+  { q: 'מי מבצע את הבנייה בפועל?', a: 'אשכר עצמה. החברה היא גם היזם וגם הקבלן המבצע, וכל השלבים — מחתימת החוזים ותכנון הפרויקט, דרך הבנייה ועד תקופת הבדק — מתבצעים בתוך החברה.' },
   { q: 'באילו אזורים החברה פועלת?', a: 'החברה מתמחה בהתחדשות עירונית באזורי הביקוש בשרון — רעננה, כפר סבא, רמת השרון והרצליה.' },
   { q: 'איך מתעדכנים לאורך התהליך?', a: 'צוות החברה פועל בשיתוף פעולה מלא עם הרשויות המקומיות ותוך עדכון שוטף של בעלי הדירות. בעלי דירות בפרויקטים פעילים יכולים להיעזר גם בפורטל הדיירים.' },
   { q: 'האם אפשר לבצע שינויים בדירה החדשה?', a: 'כן. מחלקת שינויי דיירים מלווה את התאמת הדירה — מבניית קירות והזזת נקודות חשמל, דרך שינוי חדרים, ועד בחירת ריצוף וכלים סניטריים.' },
@@ -160,7 +160,7 @@ export function StoryBar() {
   const ref = useScene((el) => revealOrn(el, 'top 92%'));
   return (
     <div ref={ref as React.RefObject<HTMLDivElement>} className={`nx-wrap ${s.storyBar}`}>
-      <Orn className={s.sbOrn}><Link href="/about" className="nx-btn">הסיפור של בוני בניין <Arrow className="" /></Link></Orn>
+      <Orn className={s.sbOrn}><Link href="/about" className="nx-btn">הסיפור של אשכר <Arrow className="" /></Link></Orn>
     </div>
   );
 }

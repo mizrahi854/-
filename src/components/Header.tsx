@@ -77,11 +77,11 @@ export default function Header() {
                 <li key={n.href}><Link href={n.href} className={s.link} aria-current={(n.href === '/' ? pathname === '/' : pathname.startsWith(n.href)) ? 'page' : undefined}>{n.label}</Link></li>
               ))}
             </ul>
-            <a href={company.residentPortal} target="_blank" rel="noopener" className={`${s.link} ${s.portal}`}>פורטל דיירים<span className="sr-only"> (נפתח בחלון חדש)</span></a>
+            <a href={company.residentPortal} className={`${s.link} ${s.portal}`}>פורטל דיירים<span className="sr-only"> (נפתח בחלון חדש)</span></a>
             <a href={company.phoneShortHref} className={s.phone}><Phone /><bdi dir="ltr">{company.phoneShort}</bdi></a>
           </nav>
-          <Link href="/" className={s.logo} aria-label="בוני בניין — דף הבית">
-            <Image src="/images/brand/logo-white.png" alt="בוני בניין — חושבים אנשים" width={600} height={407} priority sizes="160px" />
+          <Link href="/" className={s.logo} aria-label="אשכר — דף הבית">
+            <Image src="/images/brand/logo-white.svg" alt="אשכר נדל״ן — בתים שנשארים" width={600} height={407} priority sizes="160px" />
           </Link>
         </div>
       </header>
@@ -89,7 +89,7 @@ export default function Header() {
       <div id="site-menu" ref={panel} className={`${s.menu} on-ink`} role="dialog" aria-modal="true" aria-label="תפריט" hidden={!open}>
         <div className={s.menuTop}>
           <Link href="/" className={s.menuLogo} onClick={close} aria-label="דף הבית">
-            <Image src="/images/brand/logo-white.png" alt="" width={600} height={407} sizes="120px" />
+            <Image src="/images/brand/logo-white.svg" alt="" width={600} height={407} sizes="120px" />
           </Link>
           <button className={s.closeBtn} onClick={close}><Close /><span className="sr-only">סגירת התפריט</span></button>
         </div>
@@ -114,7 +114,7 @@ export default function Header() {
               <ul>
                 <li><Link href="/about#management" onClick={close}>הנהלה</Link></li>
                 <li><Link href="/#updates" onClick={close}>עדכונים ומדיה</Link></li>
-                <li><a href={company.residentPortal} target="_blank" rel="noopener">פורטל דיירים <External /></a></li>
+                <li><a href={company.residentPortal}>פורטל דיירים <External /></a></li>
               </ul>
             </div>
             <div data-mf>

@@ -15,7 +15,7 @@ import s from './ProjectsArchive.module.css';
 /**
  * /projects — after emeraldltd.co.il/our-projects: centred title between two
  * columns of photographs, a statement row with a rule and an action, then a
- * three-column grid with the strip captions. Filters are Bonei's real
+ * three-column grid with the strip captions. Filters are the site's
  * statuses/kinds and live in the URL (?status= / ?type= / ?city=), so links,
  * reloads and back navigation restore the same view.
  */
@@ -27,8 +27,8 @@ const FILTERS: { v: F; l: string }[] = [
   { v: 'occupied', l: 'מאוכלסים' },
   { v: 'commercial', l: 'מבני ציבור ומסחר' },
 ];
-const SIDE_R = ['har-sinai-8', 'c-collection', 'hamaalot-6'];
-const SIDE_L = ['rehovot-library', 'maccabi-51', 'bar-ilan-42'];
+const SIDE_R = ['beit-hadekel', 'twin-park', 'haerez-6'];
+const SIDE_L = ['rehovot-library', 'hazayit-51', 'hanarkis-42'];
 
 export default function ProjectsArchive() {
   const sp = useSearchParams(); const router = useRouter(); const pathname = usePathname();
@@ -89,20 +89,20 @@ export default function ProjectsArchive() {
       <section className={s.hero} data-hero aria-labelledby="ar-title">
         <div className={`${s.col} ${s.colR}`} data-col="r" aria-hidden="true">
           {side(SIDE_R).map((p, i) => (
-            <div key={p.id} className={s.ci} data-ci><Image src={p.images[i === 1 ? 1 : 0].src} alt="" fill sizes="22vw" quality={70} priority={i < 2} className={s.cimg} /></div>
+            <div key={p.id} className={s.ci} data-ci><Image src={(p.images[i === 1 ? 1 : 0] ?? p.images[0]).src} alt="" fill sizes="22vw" quality={70} priority={i < 2} className={s.cimg} /></div>
           ))}
         </div>
         <div className={`${s.col} ${s.colL}`} data-col="l" aria-hidden="true">
           {side(SIDE_L).map((p, i) => (
-            <div key={p.id} className={s.ci} data-ci><Image src={p.images[i === 0 ? 2 : 0].src} alt="" fill sizes="22vw" quality={70} priority={i < 2} className={s.cimg} /></div>
+            <div key={p.id} className={s.ci} data-ci><Image src={(p.images[i === 0 ? 2 : 0] ?? p.images[0]).src} alt="" fill sizes="22vw" quality={70} priority={i < 2} className={s.cimg} /></div>
           ))}
         </div>
         <div className={s.center}>
           <h1 id="ar-title" className={s.title}>
             <span className={s.l1}><span className="nx-ln" data-hl><span>פרויקטים</span></span></span>
-            <span className={`nx-ln ${s.l2}`} data-hl><span>מאז <bdi>1972</bdi></span></span>
+            <span className={`nx-ln ${s.l2}`} data-hl><span>מאז <bdi>1994</bdi></span></span>
           </h1>
-          <p className={s.p} data-hp>בוני בניין יזמה ובנתה <strong>למעלה מ־{total.value} פרויקטים</strong> — בתי מגורים והתחדשות עירונית בשרון, ומבני ציבור, חינוך ותרבות ברחבי הארץ.</p>
+          <p className={s.p} data-hp>אשכר יזמה ובנתה <strong>למעלה מ־{total.value} פרויקטים</strong> — בתי מגורים והתחדשות עירונית בשרון, ומבני ציבור, חינוך ותרבות ברחבי הארץ.</p>
           <p className={s.p} data-hp>כל פרויקט <strong>מתוכנן ומבוצע בתוך החברה</strong>, מהתכנון ועד מסירת המפתח ותקופת הבדק.</p>
         </div>
       </section>

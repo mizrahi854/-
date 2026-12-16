@@ -22,7 +22,7 @@ function octagon(w: number, h: number, inset: number, c: number) {
   return `M ${w / 2} ${b} H ${W - k} L ${W} ${b + k} V ${H - k} L ${W - k} ${H} H ${a + k} L ${a} ${H - k} V ${b + k} L ${a + k} ${b} Z`;
 }
 
-export default function ContactFrame({ id = 'contact', title = 'נשמח לשמוע מכם', sub = 'השאירו פרטים ונציג בוני בניין יחזור אליכם בהקדם.', defaultInquiry = 'purchase', kicker = "LET'S TALK" }: { id?: string; title?: string; sub?: string; defaultInquiry?: string; kicker?: string }) {
+export default function ContactFrame({ id = 'contact', title = 'נשמח לשמוע מכם', sub = 'השאירו פרטים ונציג אשכר יחזור אליכם בהקדם.', defaultInquiry = 'purchase', kicker = "LET'S TALK" }: { id?: string; title?: string; sub?: string; defaultInquiry?: string; kicker?: string }) {
   const root = useRef<HTMLElement>(null);
   const box = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ w: 0, h: 0, c: 56 });

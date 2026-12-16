@@ -15,7 +15,7 @@ import s from './OurStory.module.css';
  * a full-bleed photograph, and over its right side a tinted panel with chamfered corners holding
  * the short title (rule + OUR STORY), three paragraphs with bold phrases and a pale button with a thin arrow.
  * Scroll-bound as recorded: the section travels up the screen while the title is written and the text arrives.
- * Content is Bonei's (bonei.co.il / about), colours are Bonei's indigo, photograph is C46 & C48 in Hadera.
+ * Content is Eshkar's (fictional, src/data/company.ts); colours are the site's indigo.
  */
 export default function OurStory() {
   const root = useRef<HTMLElement>(null);
@@ -49,15 +49,15 @@ export default function OurStory() {
       <div className={s.stage} data-stage>
         <div className={s.photo} data-photo>
           <div className={s.imgWrap} data-par>
-            <Image src="/images/about/c46-c48-twin.jpg" alt="שני בנייני C46 ו־C48 בחדרה, בשעת ערב עם חלונות מוארים" fill sizes="100vw" quality={85} className={s.img} />
+            <Image src="/images/about/about-evening.jpg" alt="מגדל מגורים בשעת שקיעה, אור חם בין העצים" fill sizes="100vw" quality={85} className={s.img} />
           </div>
         </div>
         <div className={s.panel} data-panel>
           <span className={s.shape} aria-hidden="true" />
           <div className={s.body}>
             <Orn className={s.orn} end={false} lines="start"><h2 id="os-title" className={s.title} lang="en" aria-label="OUR STORY">{Array.from('OUR STORY').map((c, k) => <span key={k} data-ch aria-hidden="true">{c === ' ' ? '\u00a0' : c}</span>)}</h2></Orn>
-            <p data-bit>סיפורה של קבוצת בוני בניין מתחיל עם <strong>אליעזר מידניק ושותפו מרדכי</strong>, שייסדו את החברה בשנת <strong><bdi>1972</bdi></strong> מתוך שאיפה להחדיר גישה חדשנית אל נוף הבנייה הישראלי.</p>
-            <p data-bit>כעבור למעלה מ־50 שנה, בוני בניין בנתה <strong>למעלה מ־<bdi>500</bdi> פרויקטים ולמעלה מ־<bdi>500,000</bdi> מ״ר</strong> ברחבי הארץ, בדגש על אזורי הביקוש בשרון.</p>
+            <p data-bit>סיפורה של אשכר מתחיל עם <strong>המהנדס אהרון אשכר</strong>, שייסד את החברה בשנת <strong><bdi>1994</bdi></strong> עם שלושה עובדים ובניין מגורים אחד בהרצליה.</p>
+            <p data-bit>כעבור שלושה עשורים, אשכר השלימה <strong>למעלה מ־<bdi>120</bdi> פרויקטים ולמעלה מ־<bdi>380,000</bdi> מ״ר</strong>, בדגש על השרון והמרכז.</p>
             <p data-bit>כל השלבים — <strong>מחתימת החוזים ותכנון הפרויקט, דרך הבנייה ועד תקופת הבדק</strong> — מתבצעים בתוך החברה.</p>
             <Link href="/about" className={`nx-btn nx-btn--compact ${s.btn}`} data-bit>קראו עוד עלינו <Arrow className="" /></Link>
           </div>

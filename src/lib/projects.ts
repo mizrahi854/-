@@ -16,7 +16,7 @@ export interface Project {
   renewal: string | null;
   description: string[];
   images: ProjectImage[];
-  /** Page on bonei.co.il the data was extracted from */
+  /** Unused (fictional data); kept for shape compatibility */
   source: string;
 }
 

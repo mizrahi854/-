@@ -3,8 +3,8 @@ import { useLayoutEffect, useRef } from 'react';
 import { ensureGsap, prefersReducedMotion } from '@/lib/motion';
 
 /**
- * Two wide, soft light fields behind a dark section (smoky indigo #373054 and
- * cool blue #3D4565, low alpha). Pure radial gradients — no blur filter — moved
+ * Two wide, soft light fields behind a dark section (smoky indigo #3c4048 and
+ * cool blue #4b4e57, low alpha). Pure radial gradients — no blur filter — moved
  * only with `transform` on a scroll scrub, on a layer behind the content.
  * Each variant places the light a little differently so no two sections match.
  * The centre stays clear so photographs and text keep their contrast.

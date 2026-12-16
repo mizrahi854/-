@@ -48,7 +48,7 @@ export function AboutStory() {
         <div className={s.storyGrid} data-head>
           <div className={s.storyHead}>
             <Orn className={s.orn} end={false} lines="end"><span className={s.kicker} lang="en">OUR STORY</span></Orn>
-            <ZTitle id="st-title" lines={['שלושה דורות.', 'משפחה אחת.']} className={s.h2} />
+            <ZTitle id="st-title" lines={['שלושים שנה.', 'קו אחד.']} className={s.h2} />
           </div>
           <div className={s.storyText}>
             <p className={s.statement} data-fade>{story.founding}</p>
@@ -87,17 +87,17 @@ export function AboutBand() {
     revealText(el.querySelectorAll('[data-fade]'), el, { start: 'top 55%' });
   });
   return (
-    <section ref={ref} className={`nx ${nxFonts} ${s.band}`} aria-label="בוני בניין — חושבים אנשים">
+    <section ref={ref} className={`nx ${nxFonts} ${s.band}`} aria-label="אשכר נדל״ן — בתים שנשארים">
       <div className={s.bandFrame} data-frame>
-        <Image src="/images/brand/hero-hashmonaim-1280.jpg" alt="בניין מגורים של בוני בניין ברחוב החשמונאים, בשעת דמדומים" fill sizes="100vw" quality={78} className={s.bandImg} />
+        <Image src="/images/brand/hero-1280.jpg" alt="בניין מגורים של אשכר בשעת דמדומים" fill sizes="100vw" quality={78} className={s.bandImg} />
         <div className={s.bandShade} />
-        <p className={s.bandText} data-fade><strong>חושבים אנשים.</strong> שלושה דורות של יזמות ובנייה — מתכנון הפרויקט ועד מסירת המפתח.</p>
+        <p className={s.bandText} data-fade><strong>בתים שנשארים.</strong> שלושים שנה של יזמות ובנייה — מתכנון הפרויקט ועד מסירת המפתח.</p>
       </div>
     </section>
   );
 }
 
-/* 4 — why Bonei + credentials */
+/* 4 — why Eshkar + credentials */
 export function AboutWhy() {
   const ref = useScene<HTMLElement>((el, gsap) => {
     revealOrn(el, 'top 80%');
@@ -112,7 +112,7 @@ export function AboutWhy() {
       <Glow variant="c" />
       <div className={`nx-wrap ${s.whyGrid}`}>
         <div data-head>
-          <Orn className={s.orn} end={false} lines="end"><span className={s.kicker} lang="en">WHY BONEI BINYAN</span></Orn>
+          <Orn className={s.orn} end={false} lines="end"><span className={s.kicker} lang="en">WHY ESHKAR</span></Orn>
           <ZTitle id="why-title" lines={['בית הוא יותר', 'מארבעה קירות.']} className={s.h2} />
           <p className={`${s.statement} ${s.whyLead}`} data-fade>החברה פועלת מתוך חזון ליצור מרחבי מגורים מעוררי השראה שמטפחים קהילות, ומלווה כל לקוח לאורך כל הדרך — משלב התכנון ועד מסירת המפתח — ביחס אישי ומקצועי.</p>
         </div>

@@ -107,11 +107,11 @@ export default function TransitionProvider({ children }: { children: React.React
     return () => window.clearTimeout(t);
   }, [pathname, reveal]);
 
-  /* ---- first-load screen: Bonei mark + rules, short (~1.5s), then the two halves part from the centre ---- */
+  /* ---- first-load screen: Eshkar logo + rules, short (~1.5s), then the two halves part from the centre ---- */
   const loader = useRef<HTMLDivElement | null>(null);
   useLayoutEffect(() => {
     const l = loader.current; if (!l || prefersReducedMotion()) return;
-    try { if (sessionStorage.getItem('bonei:seen')) { l.style.display = 'none'; return; } sessionStorage.setItem('bonei:seen', '1'); } catch { /* private mode: just play it */ }
+    try { if (sessionStorage.getItem('eshkar:seen')) { l.style.display = 'none'; return; } sessionStorage.setItem('eshkar:seen', '1'); } catch { /* private mode: just play it */ }
     const { gsap } = ensureGsap();
     // The logo and rules play from CSS at first paint (no JS needed), so a slow connection still shows something at once.
     // JS only plays the exit: once hydrated and the intro has had ~0.85s on screen, the halves part from the centre.
@@ -131,7 +131,7 @@ export default function TransitionProvider({ children }: { children: React.React
       <div className="pg-half pg-half--l" />
       <div className="pg-half pg-half--r" />
       <div className="pg-rules">{Array.from({ length: 13 }, (_, k) => <i key={k} style={{ ['--k' as string]: Math.abs(k - 6) }} />)}</div>
-      {withMark && <div className="pg-mark"><img src="/images/brand/logo-white.png" alt="" width={600} height={407} /><i /></div>}
+      {withMark && <div className="pg-mark"><img src="/images/brand/logo-white.svg" alt="" width={600} height={407} /><i /></div>}
     </>
   );
 

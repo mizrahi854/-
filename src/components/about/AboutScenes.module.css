@@ -74,6 +74,6 @@
   .figV { text-align: start; }
 }
 
-.bandShade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(21, 19, 37, 0.78) 0%, rgba(21, 19, 37, 0) 55%); pointer-events: none; }
+.bandShade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(25, 27, 31, 0.78) 0%, rgba(25, 27, 31, 0) 55%); pointer-events: none; }
 .bandText { position: absolute; z-index: 1; inset-inline-start: clamp(1rem, 3vw, 3rem); bottom: clamp(1rem, 2.6vw, 2.6rem); max-width: 26em; font-size: clamp(0.92rem, 0.85rem + 0.2vw, 1.05rem); line-height: 1.6; color: rgba(255, 255, 255, 0.88); }
 .bandText strong { color: #fff; font-weight: 600; }

@@ -62,7 +62,7 @@ export default function HeroSequence() {
         });
         tl.to(q('[data-content]'), { yPercent: -28, opacity: 0, duration: 0.3, ease: 'power1.in' }, 0)
           .to(q('[data-foot]'), { opacity: 0, duration: 0.12 }, 0)
-          .to(q('[data-media]'), { scale: 1.07, yPercent: -3, duration: pCoverOut }, 0)
+          .to(q('[data-media]'), isSmall() ? { scale: 1.32, duration: pCoverOut } : { scale: 1.07, yPercent: -3, duration: pCoverOut }, 0)
           .to(front, { y: -tf, duration: 1 }, 0)
           .to(mid, { y: -tm * 0.9, duration: 1 }, 0)
           .to(back, { y: -vh * 0.75, duration: pCoverOut }, 0)
@@ -85,12 +85,12 @@ export default function HeroSequence() {
         <div className={s.hero} data-hero>
           <div className={s.media} data-media>
             <div className={s.fill} aria-hidden="true">
-              <Image src="/images/brand/hero-hashmonaim-1280.jpg" alt="" fill sizes="40vw" quality={70} />
+              <Image src="/images/brand/hero-1280.jpg" alt="" fill sizes="40vw" quality={70} />
             </div>
             <div className={s.frame}>
               <Image
-                src="/images/brand/hero-hashmonaim-2200.jpg"
-                alt="הדמיית פרויקט החשמונאים 23 ברעננה בשעת דמדומים — שני נפחי בניין לבנים עם מרפסות ירוקות"
+                src="/images/brand/hero-2200.jpg"
+                alt="הגלבוע 35 בהרצליה בשעת ערב — בניין בוטיק משיש, עץ ובטון, עם תאורה חמה"
                 fill priority sizes="(max-width: 767px) 230vw, 92vw" quality={85}
                 className={s.img}
               />
@@ -98,19 +98,19 @@ export default function HeroSequence() {
           </div>
           <div className={s.tint} data-tint aria-hidden="true" />
           <div className={s.content} data-content>
-            <p className={s.eyebrow} data-eyebrow dir="ltr"><span>BONEI BINYAN · SINCE 1972</span></p>
+            <p className={s.eyebrow} data-eyebrow dir="ltr"><span>ESHKAR · SINCE 1994</span></p>
             <h1 className={s.title}>
-              <span className={`ln ${s.l1}`} data-l1><span>חושבים</span></span>
-              <span className={`ln ${s.l2}`} data-l2><span>אנשים.</span></span>
+              <span className={`ln ${s.l1}`} data-l1><span>בתים</span></span>
+              <span className={`ln ${s.l2}`} data-l2><span>שנשארים.</span></span>
             </h1>
-            <p className={s.sub} data-sub>שלושה דורות של יזמות ובנייה</p>
+            <p className={s.sub} data-sub>שלושים שנה של יזמות ובנייה</p>
             <div data-cta className={s.ctaWrap}>
               <Link href="/projects" className={`btn btn--ghost ${s.cta}`}>לפרויקטים שלנו <Arrow /></Link>
             </div>
           </div>
           <div className={s.foot} data-foot>
             <a href="#intro" className={s.cue} aria-label="גלילה לתוכן"><ArrowDown /></a>
-            <Link href="/projects/hahashmonaim-23" className={s.caption}>החשמונאים <bdi>23</bdi> <span aria-hidden="true">|</span> רעננה</Link>
+            <Link href="/projects/hagilboa-35" className={s.caption}>הגלבוע <bdi>35</bdi> <span aria-hidden="true">|</span> הרצליה</Link>
           </div>
         </div>
 

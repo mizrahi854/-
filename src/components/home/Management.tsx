@@ -18,7 +18,7 @@ import s from './Management.module.css';
  * snaps in from the side (direction follows the order on the strip) through a slanted mask while
  * the old one is thrown the other way; name and role slide up, a lavender plate behind the photo
  * tilts to a new angle. It also plays by itself every few seconds until the visitor takes over.
- * Names, roles, photographs and bios: bonei.co.il/manegmant (src/data/company.ts).
+ * Names, roles and bios are fictional (src/data/company.ts); portraits are placeholders.
  */
 const FULL = 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)';
 const SLIM = 'polygon(38% 0%, 62% 0%, 54% 100%, 46% 100%)';
@@ -115,7 +115,7 @@ export default function Management({ showLink = true }: { showLink?: boolean }) 
         <header className={s.head} data-head>
           <div className={s.titleBox}>
             <Orn className={s.orn} end={false} lines="end"><span className={s.kicker} lang="en">MANAGEMENT</span></Orn>
-            <ZTitle id="mg-title" lines={['הנהלת', 'בוני בניין']} className={s.title} />
+            <ZTitle id="mg-title" lines={['הנהלת', 'אשכר']} className={s.title} />
           </div>
           <p className={s.sub} data-rise>{story.team}</p>
         </header>
@@ -126,7 +126,7 @@ export default function Management({ showLink = true }: { showLink?: boolean }) 
             <div className={s.frameBox}>
               {management.map((p, k) => (
                 <div key={p.id} className={s.f} data-f style={{ visibility: k === 0 ? 'visible' : 'hidden' }}>
-                  <Image src={p.img} alt={k === i ? `${p.name}, ${p.role} בבוני בניין` : ''} fill sizes="(max-width: 767px) 78vw, 30vw" quality={78} className={s.img} priority={k === 0} />
+                  <Image src={p.img} alt={k === i ? `${p.name}, ${p.role} באשכר` : ''} fill sizes="(max-width: 767px) 78vw, 30vw" quality={78} className={s.img} priority={k === 0} />
                 </div>
               ))}
             </div>

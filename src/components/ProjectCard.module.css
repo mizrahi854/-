@@ -1,6 +1,6 @@
 .card { display: block; position: relative; --mx: 50%; --my: 30%; --rx: 0deg; --ry: 0deg; }
 .tilt { transform: perspective(1200px) rotateX(var(--rx)) rotateY(var(--ry)); transition: transform 700ms var(--ease-out); transform-style: preserve-3d; }
-.frame { position: relative; overflow: hidden; background: #cfd0d8; isolation: isolate; }
+.frame { position: relative; overflow: hidden; background: #d7d4d0; isolation: isolate; }
 .img { object-fit: cover; transition: transform 1200ms var(--ease-out), filter 700ms var(--ease-out); }
 .noimg { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(160deg, var(--ink-2), var(--ink)); opacity: 1; }
 .noimg img { opacity: 0.5; }
@@ -13,7 +13,7 @@
   background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,0.0) 42%, rgba(255,255,255,0.32) 49%, rgba(255,255,255,0.0) 56%, transparent 60%);
   transform: translateX(-40%); }
 .emblem { position: absolute; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px; display: grid; place-items: center;
-  background: rgba(27,26,49,0.78); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  background: rgba(34, 36, 41,0.78); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
   clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
   opacity: 0; transform: scale(0.86); transition: opacity 500ms var(--ease-out), transform 700ms var(--ease-out); }
 .emblem img { width: 40px; height: auto; }

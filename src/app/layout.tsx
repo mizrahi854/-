@@ -11,23 +11,23 @@ const karantina = Karantina({ subsets: ['hebrew', 'latin'], weight: ['300', '400
 const assistant = Assistant({ subsets: ['hebrew', 'latin'], variable: '--f-assistant', display: 'swap' }); // variable font: same rendering, one file per subset
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://bonei.co.il'),
-  title: { default: 'בוני בניין | חושבים אנשים — יזמות ובנייה מאז 1972', template: '%s | בוני בניין' },
-  description: 'בוני בניין — חברה משפחתית ליזמות ובנייה מאז 1972. פרויקטי מגורים והתחדשות עירונית ברעננה, כפר סבא, הרצליה וחדרה, ומבני ציבור ברחבי הארץ.',
-  icons: { icon: '/images/brand/mark-white.png' },
-  openGraph: { locale: 'he_IL', type: 'website', siteName: 'בוני בניין' },
+  metadataBase: new URL('https://eshkar.co.il'),
+  title: { default: 'אשכר נדל״ן | בתים שנשארים — יזמות ובנייה מאז 1994', template: '%s | אשכר נדל״ן' },
+  description: 'אשכר נדל״ן — חברת יזמות ובנייה מאז 1994. מגורים, התחדשות עירונית ומבני ציבור בשרון ובמרכז. (פרויקט קונספט לתיק עבודות)',
+  icons: { icon: '/images/brand/icon.svg' },
+  openGraph: { locale: 'he_IL', type: 'website', siteName: 'אשכר נדל״ן' },
 };
 
-export const viewport: Viewport = { themeColor: '#24223f', width: 'device-width', initialScale: 1 };
+export const viewport: Viewport = { themeColor: '#2c2f35', width: 'device-width', initialScale: 1 };
 
-const motionBoot = `try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion');if(sessionStorage.getItem('bonei:seen'))document.documentElement.classList.add('seen')}catch(e){}`;
+const motionBoot = `try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion');if(sessionStorage.getItem('eshkar:seen'))document.documentElement.classList.add('seen')}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="he" dir="rtl" className={`${karantina.variable} ${assistant.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: motionBoot }} />
-        <link rel="preload" href="/images/brand/logo-white.png" as="image" />
+        <link rel="preload" href="/images/brand/logo-white.svg" as="image" />
       </head>
       <body>
         <a href="#main" className="skip-link">דילוג לתוכן</a>

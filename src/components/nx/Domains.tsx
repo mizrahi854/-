@@ -15,9 +15,9 @@ import s from './Domains.module.css';
  * Order is visual right→left (RTL).
  */
 const DOMAINS = [
-  { label: 'מגורים', href: '/projects', img: '/images/p/maccabi-47/00.jpg', pos: '50% 30%', alt: 'הדמיית פרויקט המגורים מכבי 47 ברעננה' },
-  { label: 'התחדשות עירונית', href: '/urban-renewal', img: '/images/p/maccabi-51/00.jpg', pos: '50% 26%', alt: 'הדמיית פרויקט ההתחדשות העירונית מכבי 51 ברעננה' },
-  { label: 'מבני ציבור ומסחר', href: '/projects?type=commercial', img: '/images/p/kugel-holon/00.jpg', pos: '50% 50%', alt: 'בית הספר והאודיטוריום קוגל בחולון, שבוצע על ידי בוני בניין' },
+  { label: 'מגורים', href: '/projects', img: '/images/p/hazayit-47/00.jpg', pos: '50% 30%', alt: 'הדמיית פרויקט המגורים הזית 47 ברעננה' },
+  { label: 'התחדשות עירונית', href: '/urban-renewal', img: '/images/p/hazayit-51/00.jpg', pos: '50% 26%', alt: 'הדמיית פרויקט ההתחדשות העירונית הזית 51 ברעננה' },
+  { label: 'מבני ציבור ומסחר', href: '/projects?type=commercial', img: '/images/p/ofek-campus/00.jpg', pos: '50% 50%', alt: 'קמפוס החינוך אופק בחולון, שבוצע על ידי אשכר' },
 ];
 
 const SLANT = 6.2; // % of strip width between a seam's top and bottom (≈ the reference angle)

@@ -27,7 +27,7 @@ export async function POST(req: Request) {
   const payload = {
     name, phone, email,
     inquiry: String(body.inquiry ?? ''), project: String(body.project ?? ''), message: String(body.message ?? '').slice(0, 4000),
-    marketingConsent: Boolean(body.marketing), source: 'bonei-website', at: new Date().toISOString(),
+    marketingConsent: Boolean(body.marketing), source: 'eshkar-website', at: new Date().toISOString(),
   };
   try {
     const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });

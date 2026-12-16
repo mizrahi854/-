@@ -18,7 +18,7 @@
 .link::after { content: ''; position: absolute; inset: auto 0 3px 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform var(--dur-base) var(--ease-out); }
 .link:hover::after, .link[aria-current='page']::after { transform: scaleX(1); }
 .portal { margin-inline-start: clamp(4px, 1vw, 20px); }
-.phone { display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #ebeaf4; color: var(--ink); font-weight: 600; font-size: 1.05rem; white-space: nowrap;
+.phone { display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #f3f0eb; color: var(--ink); font-weight: 600; font-size: 1.05rem; white-space: nowrap;
   clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px); transition: background-color var(--dur-short) var(--ease-out); }
 .phone:hover, .phone:focus-visible { background: #fff; }
 .logo { display: block; width: clamp(104px, 8.5vw, 146px); margin-inline-start: clamp(18px, 2.4vw, 40px); flex: none; transition: width var(--dur-base) var(--ease-out); }
@@ -30,7 +30,7 @@
 .header:not(.solid) { height: calc(var(--header-h) + 70px); }
 .home:not(.solid) .menuBtn { align-self: flex-start; margin-top: 34px; }
 
-.solid { background: rgba(27, 26, 49, 0.95); box-shadow: 0 1px 0 rgba(255,255,255,0.08); height: 72px; }
+.solid { background: rgba(34, 36, 41, 0.95); box-shadow: 0 1px 0 rgba(255,255,255,0.08); height: 72px; }
 @media (min-width: 768px) { .solid .logo img { width: 63%; } }
 
 /* desktop: the full link bar is always visible, so the burger is hidden (its slot is kept so the bar and the hero's curved corner stay where they were) */

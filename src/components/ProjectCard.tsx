@@ -43,11 +43,11 @@ export default function ProjectCard({ p, ratio = '4 / 5', sizes = '(max-width: 7
           {c ? (
             <Image ref={img} src={c.src} alt={`${p.title}${p.city ? ', ' + p.city : ''} — הדמיה/צילום הפרויקט`} fill sizes={sizes} className={s.img} priority={priority} quality={78} />
           ) : (
-            <div className={s.noimg} aria-hidden="true"><Image src="/images/brand/mark-white.png" alt="" width={84} height={60} /></div>
+            <div className={s.noimg} aria-hidden="true"><Image src="/images/brand/mark-white.svg" alt="" width={60} height={60} /></div>
           )}
           <span className={s.glass} aria-hidden="true" />
           <span className={s.sweep} aria-hidden="true" />
-          <span className={s.emblem} aria-hidden="true"><Image src="/images/brand/mark-white.png" alt="" width={46} height={34} /></span>
+          <span className={s.emblem} aria-hidden="true"><Image src="/images/brand/mark-white.svg" alt="" width={38} height={38} /></span>
         </div>
       </div>
       <div className={s.cap} data-card-cap>

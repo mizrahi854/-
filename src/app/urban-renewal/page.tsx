@@ -5,9 +5,9 @@ import AboutSplit from '@/components/nx/AboutSplit';
 import ContactFrame from '@/components/nx/ContactFrame';
 import { nxFonts } from '@/lib/fonts';
 
-export const metadata: Metadata = { title: 'התחדשות עירונית', description: 'התחדשות עירונית עם בוני בניין: תמ״א 38 והריסה ובנייה מחדש ברעננה, כפר סבא, רמת השרון והרצליה — יזם וקבלן מבצע תחת קורת גג אחת.' };
+export const metadata: Metadata = { title: 'התחדשות עירונית', description: 'התחדשות עירונית עם אשכר: תמ״א 38 והריסה ובנייה מחדש ברעננה, כפר סבא, רמת השרון והרצליה — יזם וקבלן מבצע תחת קורת גג אחת.' };
 
-/** Structure after emeraldltd.co.il/urban-renewal, with Bonei content, photography and colour only. */
+/** Structure after emeraldltd.co.il/urban-renewal, with Eshkar content, photography and colour only. */
 export default function UrbanRenewal() {
   return (
     <div className={`nx nx-atmos ${nxFonts}`}>

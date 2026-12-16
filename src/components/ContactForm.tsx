@@ -52,7 +52,7 @@ export default function ContactForm({ project, projects, tone = 'ink', defaultIn
     return (
       <div className={`${s.done} ${tone === 'light' ? s.light : ''} ${layout === 'row' ? s.doneRow : ''}`} role="status">
         <p className={s.doneTitle}>תודה, הפנייה התקבלה.</p>
-        <p>נציג בוני בניין יחזור אליכם בהקדם, בשעות הפעילות.</p>
+        <p>נציג אשכר יחזור אליכם בהקדם, בשעות הפעילות.</p>
         <button className="link-arrow" onClick={() => setStatus('idle')}>שליחת פנייה נוספת <Arrow className="" /></button>
       </div>
     );
@@ -122,7 +122,7 @@ export default function ContactForm({ project, projects, tone = 'ink', defaultIn
         <div className={s.rowConsent} data-fields>
           <label className={s.check}>
             <input type="checkbox" name="privacy" {...aria('privacy')} />
-            <span>אני מאשר/ת שמירה ושימוש בפרטיי לצורך מענה לפנייה, בהתאם ל<a href={company.legal.privacy} target="_blank" rel="noopener">מדיניות הפרטיות</a>.</span>
+            <span>אני מאשר/ת שמירה ושימוש בפרטיי לצורך מענה לפנייה, בהתאם ל<a href={company.legal.privacy}>מדיניות הפרטיות</a>.</span>
           </label>
           {err('privacy')}
           <label className={s.check}>
@@ -182,7 +182,7 @@ export default function ContactForm({ project, projects, tone = 'ink', defaultIn
       <div className={s.consent}>
         <label className={s.check}>
           <input type="checkbox" name="privacy" {...aria('privacy')} />
-          <span>קראתי ואני מאשר/ת שמירה ושימוש בפרטיי לצורך מענה לפנייה, בהתאם ל<a href={company.legal.privacy} target="_blank" rel="noopener">מדיניות הפרטיות</a>.</span>
+          <span>קראתי ואני מאשר/ת שמירה ושימוש בפרטיי לצורך מענה לפנייה, בהתאם ל<a href={company.legal.privacy}>מדיניות הפרטיות</a>.</span>
         </label>
         {err('privacy')}
         <label className={s.check}>

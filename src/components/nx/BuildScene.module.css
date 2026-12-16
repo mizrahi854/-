@@ -41,7 +41,7 @@
 
 /* progress label: frame → finished home */
 .state { position: absolute; z-index: 2; inset-inline: 0; bottom: 1.1rem; display: grid; justify-items: center; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.5rem, 1.1rem + 0.9vw, 2.2rem); line-height: 1; pointer-events: none; }
-.state > span { grid-area: 1 / 1; padding: 0.35em 0.9em; background: rgba(22, 19, 42, 0.82); box-shadow: inset 0 0 0 1px var(--nx-line-2); }
+.state > span { grid-area: 1 / 1; padding: 0.35em 0.9em; background: rgba(27, 29, 34, 0.82); box-shadow: inset 0 0 0 1px var(--nx-line-2); }
 .stateB { opacity: 0; }
 .link { font-family: var(--font-body); }
 /* reduced motion / no JS motion: skeleton and finished house side by side, nothing pinned */

@@ -3,7 +3,7 @@ import { Suspense } from 'react';
 import ProjectsArchive from '@/components/ProjectsArchive';
 import Domains from '@/components/nx/Domains';
 
-export const metadata: Metadata = { title: 'פרויקטים', description: 'כל פרויקטי בוני בניין: מגורים בשיווק, בתכנון ומאוכלסים, ומבני ציבור ומסחר שנמסרו.' };
+export const metadata: Metadata = { title: 'פרויקטים', description: 'כל פרויקטי אשכר: מגורים בשיווק, בתכנון ומאוכלסים, ומבני ציבור ומסחר שנמסרו.' };
 
 export default function ProjectsPage() {
   return (

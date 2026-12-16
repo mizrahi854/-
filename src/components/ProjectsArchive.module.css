@@ -9,7 +9,7 @@
 .cimg { object-fit: cover; }
 /* the columns sink into the page tone at their inner edges and bottom */
 .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(180deg, rgba(22, 19, 42, 0.5) 0%, rgba(22, 19, 42, 0) 22%, rgba(22, 19, 42, 0) 62%, var(--nx-bg) 100%); }
+  background: linear-gradient(180deg, rgba(27, 29, 34, 0.5) 0%, rgba(27, 29, 34, 0) 22%, rgba(27, 29, 34, 0) 62%, var(--nx-bg) 100%); }
 
 .center { position: relative; z-index: 1; width: min(40vw, 640px); display: grid; justify-items: center; text-align: center; gap: clamp(10px, 1.1vw, 18px); }
 .title { display: grid; justify-items: center; font-family: var(--font-display); line-height: 0.82; }
